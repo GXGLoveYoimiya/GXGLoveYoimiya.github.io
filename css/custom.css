@@ -18,9 +18,13 @@
   font-style: normal;
 }
 
-/* Text glyphs in SNS circles (Bilibili / Douyin have no Font Awesome 4 icon) */
-.fa-stack .sns-text {
-  font-style: normal;
-  font-weight: bold;
-  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+/* Official Douyin / Bilibili logos inside the SNS circles */
+.fa-stack .sns-svg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1.05em;
+  height: 1.05em;
+  transform: translate(-50%, -50%);
+  color: #fff;
 }
