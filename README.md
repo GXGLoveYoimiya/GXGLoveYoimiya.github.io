@@ -1,6 +1,6 @@
 # GXGLoveYoimiya's Blog
 
-https://gxgloveyoimiya.github.io
+https://blog.gxgloveyoimiya.site
 
 记录我做的安卓 Root / LSPosed 模块和小工具。文章和关于页都有中文、日文、英文三个版本，默认跟随浏览器语言，也可以在页面上手动切换。
 
