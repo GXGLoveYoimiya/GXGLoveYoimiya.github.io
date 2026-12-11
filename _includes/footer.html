@@ -9,11 +9,7 @@
                 <p class="copyright text-muted">
                     Copyright &copy; {{ site.title }} {{ site.time | date: '%Y' }}
                     <br>
-                    Powered by <a href="https://huxpro.github.io">Hux Blog</a> |
-                    <iframe style="margin-left: 2px; margin-bottom:-5px;" frameborder="0" scrolling="0" width="100px"
-                        height="20px"
-                        src="https://ghbtns.com/github-btn.html?user=huxpro&repo=huxpro.github.io&type=star&count=true">
-                    </iframe>
+                    Theme by <a href="https://github.com/Huxpro/huxpro.github.io">Hux Blog</a>
                 </p>
             </div>
         </div>
@@ -220,13 +216,21 @@
 {% if page.multilingual %}
 <!-- Handle Language Change -->
 <script type="text/javascript">
-    // get nodes
-    var $zh = document.querySelector(".zh");
-    var $en = document.querySelector(".en");
-    var $select = document.querySelector("select");
+    // Supported languages; the first one is the fallback.
+    var LANGS = ["zh", "ja", "en"];
+    var $select = document.querySelector("select.sel-lang");
 
-    // Changes at v1.8.1: include lang flag as a url query. This interop well with catalog hash anchors.
-    function getLang() { return new URLSearchParams(document.location.search).get("lang") }
+    // Language comes from ?lang=, otherwise from the browser language.
+    function getLang() {
+        var lang = new URLSearchParams(document.location.search).get("lang");
+        if (LANGS.indexOf(lang) >= 0) return lang;
+        var langs = navigator.languages || [navigator.language || ""];
+        for (var i = 0; i < langs.length; i++) {
+            var code = (langs[i] || "").toLowerCase().split("-")[0];
+            if (LANGS.indexOf(code) >= 0) return code;
+        }
+        return "en";
+    }
 
     function setLang(newLang) {
         var params = new URLSearchParams(document.location.search)
@@ -234,39 +238,24 @@
         document.location.search = params.toString()  // refresh.
     }
 
-    // handle render
     function _render() {
-        var lang = getLang()
-        // en
-        if (lang == "en") {
-            $select.selectedIndex = 1;
-            $en.style.display = "block";
-            $en.classList.add("active");
-            $zh.style.display = "none";
-            $zh.classList.remove("active");
-            // default to zh-cn
-        } else {
-            $select.selectedIndex = 0;
-            $zh.style.display = "block";
-            $zh.classList.add("active");
-            $en.style.display = "none";
-            $en.classList.remove("active");
-        }
-        // interop with catalog 
+        var lang = getLang();
+        document.documentElement.lang = lang;
+        if ($select) $select.value = lang;
+        LANGS.forEach(function (l) {
+            document.querySelectorAll(".post-container." + l).forEach(function ($el) {
+                $el.style.display = (l == lang) ? "block" : "none";
+                $el.classList.toggle("active", l == lang);
+            });
+        });
+        // interop with catalog
         generateCatalog(".catalog-body");
     }
 
-    // handle select change
-    function onLanChange(index) {
-        if (index == 0) {
-            lang = "zh"
-        } else {
-            lang = "en"
-        }
+    function onLanChange(lang) {
         setLang(lang)
     }
 
-    // init
     _render();
 </script>
 {% endif %}

@@ -1,7 +1,7 @@
 {
-  "name": "Hux Blog",
-  "short_name": "Hux Blog",
-  "description": "About an engineer & designer who loves web.",
+  "name": "GXGLoveYoimiya's Blog",
+  "short_name": "GXG Blog",
+  "description": "Root & LSPosed modules and Android tools by GXGLoveYoimiya.",
   "icons": [{
     "src": "icons/128.png",
     "sizes": "128x128",

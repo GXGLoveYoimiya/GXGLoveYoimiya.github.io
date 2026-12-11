@@ -1,63 +1,19 @@
-[Hux Blog](https://huxpro.github.io)
-================================
+# GXGLoveYoimiya's Blog
 
-> The original Jekyll blog and theme, preserved at [huxpro.github.io](https://huxpro.github.io). For Hux's current website, visit [hux.pro](https://hux.pro).
+https://gxgloveyoimiya.github.io
 
-![](https://huxpro.github.io/img/blog-desktop.jpg)
+记录我做的安卓 Root / LSPosed 模块和小工具。文章和关于页都有中文、日文、英文三个版本，默认跟随浏览器语言，也可以在页面上手动切换。
 
+Root / LSPosed モジュールと Android ツールの記録です。記事は中国語・日本語・英語の 3 言語で、ブラウザーの言語に合わせて表示されます。
 
-[User Manual 👉](_doc/Manual.md)
---------------------------------------------------
+Notes on the Android root / LSPosed modules and tools I make. Posts come in Chinese, Japanese and English; the page follows your browser language and can be switched by hand.
 
-### Getting Started
+## 本地预览 · Local preview
 
-1. You will need [Ruby](https://www.ruby-lang.org/en/) and [Bundler](https://bundler.io/) to use [Jekyll](https://jekyllrb.com/). Following [Using Jekyll with Bundler](https://jekyllrb.com/tutorials/using-jekyll-with-bundler/) to fullfill the enviromental requirement.
-
-2. Installed dependencies in the `Gemfile`:
-
-```sh
-$ bundle install 
+```bash
+bundle exec jekyll serve
 ```
 
-3. Serve the website (`localhost:4000` by default):
+## 主题 · Theme
 
-```sh
-$ bundle exec jekyll serve  # alternatively, npm start
-```
-
-### Development (Build From Source)
-
-To modify the theme, you will need [Grunt](https://gruntjs.com/). There are numbers of tasks you can find in the `Gruntfile.js`, includes minifing JavaScript, compiling `.less` to `.css`, adding banners to keep the Apache 2.0 license intact, watching for changes, etc. 
-
-Yes, they were inherited and are extremely old-fashioned. There is no modularization and transpilation, etc.
-
-Critical Jekyll-related code are located in `_include/` and `_layouts/`. Most of them are [Liquid](https://github.com/Shopify/liquid/wiki) templates.
-
-This theme uses the default code syntax highlighter of jekyll, [Rouge](http://rouge.jneen.net/), which is compatible with Pygments theme so just pick any pygments theme css (e.g. from [here](http://jwarby.github.io/jekyll-pygments-themes/languages/javascript.html) and replace the content of `highlight.less`.
-
-
-### Interesting to know more? Checkout the [full user manual](_doc/Manual.md)!
-
-
-Other Resources
----------------
-
-Ports
-- [**Hexo**](https://github.com/Kaijun/hexo-theme-huxblog) by @kaijun
-- [**React-SSR**](https://github.com/LucasIcarus/huxpro.github.io/tree/ssr) by @LucasIcarus
-
-[Starter/Boilerplate](https://github.com/huxpro/huxblog-boilerplate)
-- Out of date. Helps wanted for updating it on par with the main repo
-
-Translation
-- [🇨🇳  中文文档（有点过时）](https://github.com/Huxpro/huxpro.github.io/blob/master/_doc/README.zh.md)
-
-
-License
--------
-
-Apache License 2.0.
-Copyright (c) 2015-present Huxpro
-
-Hux Blog is derived from [Clean Blog Jekyll Theme (MIT License)](https://github.com/BlackrockDigital/startbootstrap-clean-blog-jekyll/)
-Copyright (c) 2013-2016 Blackrock Digital LLC.
+基于 [Hux Blog](https://github.com/Huxpro/huxpro.github.io)（Apache License 2.0）。Based on Hux Blog.
