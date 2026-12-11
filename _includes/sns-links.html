@@ -78,4 +78,24 @@
     </a>
   </li>
   {% endif %}
+  {% if site.bilibili_uid %}
+  <li>
+    <a target="_blank" rel="noopener" href="https://space.bilibili.com/{{ site.bilibili_uid }}" aria-label="Bilibili">
+      <span class="fa-stack fa-lg">
+        <i class="fa fa-circle fa-stack-2x"></i>
+        <i class="fa fa-stack-1x fa-inverse sns-text">B</i>
+      </span>
+    </a>
+  </li>
+  {% endif %}
+  {% if site.douyin_url %}
+  <li>
+    <a target="_blank" rel="noopener" href="{{ site.douyin_url }}" aria-label="抖音 Douyin">
+      <span class="fa-stack fa-lg">
+        <i class="fa fa-circle fa-stack-2x"></i>
+        <i class="fa fa-stack-1x fa-inverse sns-text">抖</i>
+      </span>
+    </a>
+  </li>
+  {% endif %}
 </ul>

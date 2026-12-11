@@ -17,3 +17,10 @@
 .post-content-preview {
   font-style: normal;
 }
+
+/* Text glyphs in SNS circles (Bilibili / Douyin have no Font Awesome 4 icon) */
+.fa-stack .sns-text {
+  font-style: normal;
+  font-weight: bold;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
