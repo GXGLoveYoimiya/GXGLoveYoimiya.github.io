@@ -1,0 +1,19 @@
+/* Site-specific overrides on top of hux-blog.min.css */
+
+/* Keep the big header title inside narrow screens */
+.intro-header .site-heading h1,
+.intro-header .page-heading h1 {
+  font-size: clamp(28px, 10vw, 50px);
+  overflow-wrap: anywhere;
+}
+@media only screen and (min-width: 768px) {
+  .intro-header .site-heading h1,
+  .intro-header .page-heading h1 {
+    font-size: 80px;
+  }
+}
+
+/* CJK has no real italic; the browser's fake slant looks rough */
+.post-content-preview {
+  font-style: normal;
+}
