@@ -39,6 +39,11 @@
                 var t = el.getAttribute("data-" + lang);
                 if (t) el.textContent = t;
             });
+            // Input placeholders: data-zh / data-ja / data-en
+            document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
+                var t = el.getAttribute("data-" + lang);
+                if (t) el.setAttribute("placeholder", t);
+            });
             // "中文 · 日本語 · English" style descriptions: show only the current part
             document.querySelectorAll(".i18n-split").forEach(function (el) {
                 if (!el.hasAttribute("data-all")) el.setAttribute("data-all", el.textContent);

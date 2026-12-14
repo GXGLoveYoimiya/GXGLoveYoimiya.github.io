@@ -210,3 +210,60 @@
     display: none;
   }
 }
+
+/* Search overlay: sit above fixed navbar, clear close button, responsive input */
+.search-page {
+  z-index: 1100;
+  pointer-events: none;
+  visibility: hidden;
+}
+.search-page.search-active {
+  pointer-events: auto;
+  visibility: visible;
+}
+.search-page .search-icon-close-container {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  padding: 0;
+  z-index: 10;
+}
+.search-page .search-icon-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #404040;
+  cursor: pointer;
+}
+.search-page .search-icon-close:hover {
+  background: rgba(0, 0, 0, 0.06);
+  opacity: 1;
+}
+.search-page .search-icon-close i {
+  font-size: 24px;
+  line-height: 1;
+}
+.search-page .search-main {
+  padding-top: 72px;
+}
+.search-page #search-input {
+  font-size: clamp(20px, 5vw, 28px);
+  padding: 8px 0 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #e5e5e5;
+  background: transparent;
+}
+@media only screen and (max-width: 767px) {
+  .search-page .search-main {
+    padding-top: 64px;
+  }
+  .search-page #search-input {
+    margin-left: 0;
+  }
+}

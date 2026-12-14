@@ -252,21 +252,41 @@
         var $searchInput = $('#search-input');
         var $body = $('body');
 
+        function openSearch() {
+            if (window.__HuxNav__ && typeof window.__HuxNav__.close === 'function') {
+                window.__HuxNav__.close();
+            }
+            $('.lang-switch').removeClass('open');
+            $searchPage.addClass('search-active');
+            $body.addClass('no-scroll');
+            setTimeout(function () {
+                $searchInput.focus();
+            }, 50);
+        }
+
+        function closeSearch() {
+            $searchPage.removeClass('search-active');
+            $body.removeClass('no-scroll');
+            $searchInput.blur();
+        }
+
         $searchOpen.on('click', function (e) {
             e.preventDefault();
-            $searchPage.toggleClass('search-active');
-            var prevClasses = $body.attr('class') || '';
-            setTimeout(function () {
-                $body.addClass('no-scroll');
-            }, 400)
-
             if ($searchPage.hasClass('search-active')) {
-                $searchClose.on('click', function (e) {
-                    e.preventDefault();
-                    $searchPage.removeClass('search-active');
-                    $body.attr('class', prevClasses);  // from closure 
-                });
-                $searchInput.focus();
+                closeSearch();
+            } else {
+                openSearch();
+            }
+        });
+
+        $searchClose.on('click', function (e) {
+            e.preventDefault();
+            closeSearch();
+        });
+
+        $(document).on('keydown', function (e) {
+            if (e.key === 'Escape' && $searchPage.hasClass('search-active')) {
+                closeSearch();
             }
         });
     });
