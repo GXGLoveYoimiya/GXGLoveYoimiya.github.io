@@ -177,3 +177,20 @@
   background: #0085a1;
   color: #fff;
 }
+
+/* Phones: Bootstrap caps the collapsed menu at 340px, which cut off items */
+@media only screen and (max-width: 767px) {
+  .navbar-custom .navbar-collapse {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  /* Three languages on one row */
+  .navbar-custom .lang-switch.open .lang-menu {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 0 6px 10px;
+  }
+  .navbar-custom .nav .lang-menu li a {
+    padding: 2px 8px;
+  }
+}
