@@ -6,23 +6,59 @@ nav-ja: "支援"
 description: "赞助 · 支援 · Donate"
 header-img: "img/home-bg-geek.jpg"
 header-mask: 0.3
-multilingual: true
 ---
 
-<!-- Chinese Version -->
-<div class="zh post-container">
-    {% capture donate_zh %}{% include donate/zh.md %}{% endcapture %}
-    {{ donate_zh | markdownify }}
+<div class="donate">
+
+<p data-i18n
+   data-zh="如果我做的东西对你有帮助，欢迎赞助支持。所有项目都会继续免费开源。"
+   data-ja="私の作ったものが役に立ったら、支援していただけるとうれしいです。すべてのプロジェクトは引き続き無料のオープンソースです。"
+   data-en="If my projects are useful to you, a donation is very welcome. All projects will stay free and open source.">If my projects are useful to you, a donation is very welcome. All projects will stay free and open source.</p>
+
+<h2 data-i18n data-zh="爱发电" data-ja="愛発電（Afdian）" data-en="Afdian">Afdian</h2>
+<p data-i18n
+   data-zh="支持支付宝、微信支付。"
+   data-ja="Alipay、WeChat Pay に対応しています。"
+   data-en="Supports Alipay and WeChat Pay.">Supports Alipay and WeChat Pay.</p>
+<p>
+  <a class="donate-btn" href="{{ site.afdian_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/img/sns/afdian.png' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}" alt="">
+    <span data-i18n data-zh="在爱发电赞助" data-ja="愛発電で支援する" data-en="Support on Afdian">Support on Afdian</span>
+  </a>
+</p>
+
+<h2 data-i18n data-zh="加密货币（USDT）" data-ja="暗号資産（USDT）" data-en="Crypto (USDT)">Crypto (USDT)</h2>
+<p class="donate-warn" data-i18n
+   data-zh="请务必选择与地址对应的网络转账，网络选错的转账无法找回。只接收 USDT，请不要转入其他代币或 NFT。"
+   data-ja="送金の際は、必ずアドレスに対応するネットワークを選んでください。ネットワークを間違えた送金は取り戻せません。USDT のみ受け付けています。ほかのトークンや NFT は送らないでください。"
+   data-en="Always send on the network that matches the address; transfers on the wrong network cannot be recovered. Only USDT is accepted; please do not send other tokens or NFTs.">Always send on the network that matches the address; transfers on the wrong network cannot be recovered. Only USDT is accepted; please do not send other tokens or NFTs.</p>
+
+<div class="donate-cards">
+  {% for w in site.data.donate %}
+  <div class="donate-card">
+    <div class="donate-net">{{ w.coin }} · {{ w.network }}</div>
+    <img class="donate-qr" src="{{ w.qr | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}" alt="{{ w.coin }} {{ w.network }} QR" width="180" height="180">
+    <code class="donate-addr">{{ w.address }}</code>
+    <button type="button" class="donate-copy" data-addr="{{ w.address }}">
+      <span data-i18n data-zh="复制地址" data-ja="アドレスをコピー" data-en="Copy address">Copy address</span>
+    </button>
+  </div>
+  {% endfor %}
 </div>
 
-<!-- Japanese Version -->
-<div class="ja post-container">
-    {% capture donate_ja %}{% include donate/ja.md %}{% endcapture %}
-    {{ donate_ja | markdownify }}
 </div>
 
-<!-- English Version -->
-<div class="en post-container">
-    {% capture donate_en %}{% include donate/en.md %}{% endcapture %}
-    {{ donate_en | markdownify }}
-</div>
+<script>
+  document.querySelectorAll(".donate-copy").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var label = b.querySelector("span");
+      var lang = (document.documentElement.lang || "en").slice(0, 2);
+      var done = { zh: "已复制", ja: "コピーしました", en: "Copied" }[lang] || "Copied";
+      navigator.clipboard.writeText(b.getAttribute("data-addr")).then(function () {
+        var old = label.textContent;
+        label.textContent = done;
+        setTimeout(function () { label.textContent = old; }, 1500);
+      });
+    });
+  });
+</script>

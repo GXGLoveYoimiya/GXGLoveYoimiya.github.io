@@ -1,0 +1,9 @@
+# 赞助页的收款地址（币安充值地址）
+- coin: USDT
+  network: TRC20 (Tron)
+  address: TQA39yKLJ4682abSpoYSeu9q8MmHaAK4v8
+  qr: /img/donate/usdt-trc20.svg
+- coin: USDT
+  network: BEP20 (BNB Smart Chain)
+  address: "0xa4532a0e9e058c167fc84f7a512a79cc501cb6b9"
+  qr: /img/donate/usdt-bep20.svg
