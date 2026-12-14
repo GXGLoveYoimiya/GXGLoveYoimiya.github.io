@@ -9,7 +9,7 @@
 - [Auto SIM PIN](https://github.com/GXGLoveYoimiya/Auto-SIM-PIN)：开机不再弹出 SIM PIN 界面，解锁手机后自动输入已保存的 PIN（Root 模块 + 应用）
 - [Gboard Tweaks](https://github.com/GXGLoveYoimiya/GboardTweaks)：给 Gboard 的拼音、日文、剪贴板和主题加一些小改进（LSPosed 模块）
 - [AG Remote](https://github.com/GXGLoveYoimiya/AG-Remote)：通过 Tailscale，用手机原生 App 远程使用电脑上的 Antigravity
-- [QQ Music Furigana](https://github.com/GXGLoveYoimiya/QQMusicFurigana)：给 QQ音乐的日文歌词标注振假名（LSPosed 模块）
+- [Re:QQ Music](https://github.com/GXGLoveYoimiya/ReQQMusic)：给 QQ音乐的日文歌词标注假名，并改进本地歌曲匹配（LSPosed 模块，原名 QQ Music Furigana）
 - [Hyper Picker Fix](https://github.com/GXGLoveYoimiya/HyperPickerFix)：HyperOS 上选照片时改用小米相册的完整选图界面，能看到全部相册（LSPosed 模块）
 
 ##### 联系

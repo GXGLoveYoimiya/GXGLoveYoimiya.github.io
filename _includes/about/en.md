@@ -9,7 +9,7 @@ All of my projects are on [GitHub](https://github.com/GXGLoveYoimiya) under GPL-
 - [Auto SIM PIN](https://github.com/GXGLoveYoimiya/Auto-SIM-PIN): Skip the SIM PIN screen at boot and automatically enter your saved PIN after unlocking the phone (Root module + app)
 - [Gboard Tweaks](https://github.com/GXGLoveYoimiya/GboardTweaks): Small improvements to Gboard's Pinyin, Japanese, clipboard, and themes (LSPosed module)
 - [AG Remote](https://github.com/GXGLoveYoimiya/AG-Remote): Use Antigravity on your PC remotely from a native mobile app over Tailscale
-- [QQ Music Furigana](https://github.com/GXGLoveYoimiya/QQMusicFurigana): Add furigana to Japanese lyrics in QQ Music (LSPosed module)
+- [Re:QQ Music](https://github.com/GXGLoveYoimiya/ReQQMusic): Furigana for Japanese lyrics and better local song matching in QQ Music (LSPosed module, formerly QQ Music Furigana)
 - [Hyper Picker Fix](https://github.com/GXGLoveYoimiya/HyperPickerFix): Use the full Xiaomi Gallery picker, with all your albums, when picking photos on HyperOS (LSPosed module)
 
 ##### Contact
