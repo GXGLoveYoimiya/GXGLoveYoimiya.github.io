@@ -18,16 +18,6 @@
   font-style: normal;
 }
 
-/* Official Douyin / Bilibili logos inside the SNS circles */
-.fa-stack .sns-svg {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 1.05em;
-  height: 1.05em;
-  transform: translate(-50%, -50%);
-  color: #fff;
-}
 
 /* Language button in the navbar */
 .navbar-custom .lang-switch {
@@ -81,4 +71,20 @@
     padding: 4px 15px;
     font-size: 13px;
   }
+}
+
+/* Social links: each platform's official icon, unchanged */
+.sns-icons > li {
+  padding: 0 6px;
+}
+.sns-icons img {
+  display: block;
+  width: 36px;
+  height: 36px;
+  border-radius: 22%;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.sns-icons a:hover img {
+  opacity: 0.8;
 }
