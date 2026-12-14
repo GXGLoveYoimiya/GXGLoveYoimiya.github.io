@@ -21,15 +21,26 @@
                 <div class="navbar-collapse">
                     <ul class="nav navbar-nav navbar-right">
                         <li>
-                            <a href="{{ site.baseurl }}/">Home</a>
+                            <a href="{{ site.baseurl }}/"><span data-i18n data-zh="首页" data-ja="ホーム" data-en="Home">Home</span></a>
                         </li>
                         {% for page in site.pages %}
                         {% if page.title and page.hide-in-nav != true %}
                         <li>
-                            <a href="{{ page.url | prepend: site.baseurl }}">{{ page.title }}</a>
+                            <a href="{{ page.url | prepend: site.baseurl }}"><span data-i18n data-zh="{{ page.nav-zh | default: page.title }}" data-ja="{{ page.nav-ja | default: page.title }}" data-en="{{ page.title }}">{{ page.title }}</span></a>
                         </li>
                         {% endif %}
                         {% endfor %}
+                        <li class="lang-switch">
+                            <a href="javascript:void(0)" class="lang-toggle" aria-label="Language / 语言 / 言語">
+                                <i class="fa fa-globe"></i>
+                                <span data-i18n data-zh="简体中文" data-ja="日本語" data-en="English">English</span>
+                            </a>
+                            <ul class="lang-menu">
+                                <li><a href="?lang=zh" data-lang="zh" lang="zh-CN">简体中文</a></li>
+                                <li><a href="?lang=ja" data-lang="ja" lang="ja">日本語</a></li>
+                                <li><a href="?lang=en" data-lang="en" lang="en">English</a></li>
+                            </ul>
+                        </li>
                         <li class="search-icon">
                             <a href="javascript:void(0)">
                                 <i class="fa fa-search"></i>
@@ -92,6 +103,7 @@
         document.addEventListener('click', function (e) {
             if (e.target == $toggle) return;
             if (e.target.className == 'icon-bar') return;
+            if (e.target.closest && e.target.closest('.lang-toggle')) return;
             __HuxNav__.close();
         })
     </script>

@@ -28,3 +28,57 @@
   transform: translate(-50%, -50%);
   color: #fff;
 }
+
+/* Language button in the navbar */
+.navbar-custom .lang-switch {
+  position: relative;
+}
+.navbar-custom .lang-switch .lang-toggle .fa-globe {
+  margin-right: 5px;
+}
+.navbar-custom .lang-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  min-width: 130px;
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: rgba(0, 0, 0, 0.12) 0 1px 6px, rgba(0, 0, 0, 0.24) 0 1px 4px;
+  z-index: 10;
+}
+.navbar-custom .lang-switch.open .lang-menu {
+  display: block;
+}
+.navbar-custom .nav .lang-menu li a {
+  display: block;
+  padding: 8px 18px;
+  color: #404040;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 14px;
+  font-weight: 400;
+}
+.navbar-custom .nav .lang-menu li a:hover,
+.navbar-custom .nav .lang-menu li a.active {
+  color: #0085a1;
+  background: transparent;
+}
+.navbar-custom .nav .lang-menu li a.active {
+  font-weight: 700;
+}
+@media only screen and (max-width: 767px) {
+  .navbar-custom .lang-menu {
+    position: static;
+    box-shadow: none;
+    padding: 0 0 4px 12px;
+    background: transparent;
+  }
+  .navbar-custom .nav .lang-menu li a {
+    padding: 4px 15px;
+    font-size: 13px;
+  }
+}

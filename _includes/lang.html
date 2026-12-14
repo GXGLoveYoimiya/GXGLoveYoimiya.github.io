@@ -1,0 +1,87 @@
+<!-- Site-wide language: 简体中文 / 日本語 / English -->
+<script type="text/javascript">
+    (function () {
+        // Supported languages; English is the fallback.
+        var LANGS = ["zh", "ja", "en"];
+        var KEY = "blog-lang";
+
+        // ?lang= first, then the saved choice, then the browser language.
+        function getLang() {
+            var q = new URLSearchParams(document.location.search).get("lang");
+            if (LANGS.indexOf(q) >= 0) return q;
+            try {
+                var saved = localStorage.getItem(KEY);
+                if (LANGS.indexOf(saved) >= 0) return saved;
+            } catch (e) {}
+            var langs = navigator.languages || [navigator.language || ""];
+            for (var i = 0; i < langs.length; i++) {
+                var code = (langs[i] || "").toLowerCase().split("-")[0];
+                if (LANGS.indexOf(code) >= 0) return code;
+            }
+            return "en";
+        }
+
+        function render(lang) {
+            document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
+            // Article / page bodies written in three languages
+            LANGS.forEach(function (l) {
+                document.querySelectorAll(".post-container." + l).forEach(function (el) {
+                    el.style.display = (l == lang) ? "block" : "none";
+                    el.classList.toggle("active", l == lang);
+                });
+            });
+            // Short labels: data-zh / data-ja / data-en
+            document.querySelectorAll("[data-i18n]").forEach(function (el) {
+                var t = el.getAttribute("data-" + lang);
+                if (t) el.textContent = t;
+            });
+            // "中文 · 日本語 · English" style descriptions: show only the current part
+            document.querySelectorAll(".i18n-split").forEach(function (el) {
+                if (!el.hasAttribute("data-all")) el.setAttribute("data-all", el.textContent);
+                var parts = el.getAttribute("data-all").split(" · ");
+                el.textContent = parts.length == 3 ? parts[LANGS.indexOf(lang)] : el.getAttribute("data-all");
+            });
+            document.querySelectorAll(".lang-menu a").forEach(function (a) {
+                a.classList.toggle("active", a.getAttribute("data-lang") == lang);
+            });
+            // Rebuild the side catalog for the visible language
+            if (typeof generateCatalog === "function" && document.querySelector(".catalog-body")) {
+                generateCatalog(".catalog-body");
+            }
+        }
+
+        window.setBlogLang = function (lang) {
+            if (LANGS.indexOf(lang) < 0) return;
+            try { localStorage.setItem(KEY, lang); } catch (e) {}
+            // Drop ?lang= so the saved choice applies from now on
+            var params = new URLSearchParams(document.location.search);
+            if (params.has("lang")) {
+                params.delete("lang");
+                var qs = params.toString();
+                history.replaceState(null, "", document.location.pathname + (qs ? "?" + qs : "") + document.location.hash);
+            }
+            render(lang);
+        };
+
+        // Language button in the navbar
+        var sw = document.querySelector(".lang-switch");
+        if (sw) {
+            sw.querySelector(".lang-toggle").addEventListener("click", function (e) {
+                e.preventDefault();
+                sw.classList.toggle("open");
+            });
+            sw.querySelectorAll(".lang-menu a").forEach(function (a) {
+                a.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    sw.classList.remove("open");
+                    window.setBlogLang(a.getAttribute("data-lang"));
+                });
+            });
+            document.addEventListener("click", function (e) {
+                if (!sw.contains(e.target)) sw.classList.remove("open");
+            });
+        }
+
+        render(getLang());
+    })();
+</script>

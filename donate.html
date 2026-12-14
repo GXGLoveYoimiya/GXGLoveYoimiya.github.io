@@ -1,0 +1,28 @@
+---
+layout: page
+title: "Donate"
+nav-zh: "赞助"
+nav-ja: "支援"
+description: "赞助 · 支援 · Donate"
+header-img: "img/home-bg-geek.jpg"
+header-mask: 0.3
+multilingual: true
+---
+
+<!-- Chinese Version -->
+<div class="zh post-container">
+    {% capture donate_zh %}{% include donate/zh.md %}{% endcapture %}
+    {{ donate_zh | markdownify }}
+</div>
+
+<!-- Japanese Version -->
+<div class="ja post-container">
+    {% capture donate_ja %}{% include donate/ja.md %}{% endcapture %}
+    {{ donate_ja | markdownify }}
+</div>
+
+<!-- English Version -->
+<div class="en post-container">
+    {% capture donate_en %}{% include donate/en.md %}{% endcapture %}
+    {{ donate_en | markdownify }}
+</div>

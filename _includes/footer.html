@@ -212,53 +212,7 @@
 {% endunless %}
 
 
-<!-- Multi-Lingual -->
-{% if page.multilingual %}
-<!-- Handle Language Change -->
-<script type="text/javascript">
-    // Supported languages; the first one is the fallback.
-    var LANGS = ["zh", "ja", "en"];
-    var $select = document.querySelector("select.sel-lang");
-
-    // Language comes from ?lang=, otherwise from the browser language.
-    function getLang() {
-        var lang = new URLSearchParams(document.location.search).get("lang");
-        if (LANGS.indexOf(lang) >= 0) return lang;
-        var langs = navigator.languages || [navigator.language || ""];
-        for (var i = 0; i < langs.length; i++) {
-            var code = (langs[i] || "").toLowerCase().split("-")[0];
-            if (LANGS.indexOf(code) >= 0) return code;
-        }
-        return "en";
-    }
-
-    function setLang(newLang) {
-        var params = new URLSearchParams(document.location.search)
-        params.set("lang", newLang)
-        document.location.search = params.toString()  // refresh.
-    }
-
-    function _render() {
-        var lang = getLang();
-        document.documentElement.lang = lang;
-        if ($select) $select.value = lang;
-        LANGS.forEach(function (l) {
-            document.querySelectorAll(".post-container." + l).forEach(function ($el) {
-                $el.style.display = (l == lang) ? "block" : "none";
-                $el.classList.toggle("active", l == lang);
-            });
-        });
-        // interop with catalog
-        generateCatalog(".catalog-body");
-    }
-
-    function onLanChange(lang) {
-        setLang(lang)
-    }
-
-    _render();
-</script>
-{% endif %}
+{% include lang.html %}
 
 <!-- Simple Jekyll Search -->
 <script>
