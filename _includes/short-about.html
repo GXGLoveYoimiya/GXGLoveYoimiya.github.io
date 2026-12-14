@@ -1,12 +1,12 @@
 <section class="visible-md visible-lg">
   <hr>
-  <h5><a href="{{'/about/' | prepend: site.baseurl }}">ABOUT ME</a></h5>
+  <h5><a href="{{'/about/' | prepend: site.baseurl }}"><span data-i18n data-zh="关于我" data-ja="自己紹介" data-en="ABOUT ME">ABOUT ME</span></a></h5>
   <div class="short-about">
     {% if site.sidebar-avatar %}
     <img src="{{site.sidebar-avatar}}" />
     {% endif %}
     {% if site.sidebar-about-description %}
-    <p>{{site.sidebar-about-description}}</p>
+    <p class="i18n-split">{{site.sidebar-about-description}}</p>
     {% endif %}
     <!-- SNS Link -->
     {% include sns-links.html %}

@@ -1,0 +1,10 @@
+{%- assign _c = include.post.content -%}
+{%- if include.post.multilingual -%}
+{%- assign _parts = _c | split: "<!-- Japanese Version -->" -%}
+{%- assign _rest = _parts[1] | split: "<!-- English Version -->" -%}
+<div class="post-content-preview" data-lang-block="zh">{{ _parts[0] | strip_html | truncate: 200 }}</div>
+<div class="post-content-preview" data-lang-block="ja" style="display:none">{{ _rest[0] | strip_html | truncate: 200 }}</div>
+<div class="post-content-preview" data-lang-block="en" style="display:none">{{ _rest[1] | strip_html | truncate: 300 }}</div>
+{%- else -%}
+<div class="post-content-preview">{{ _c | strip_html | truncate: 200 }}</div>
+{%- endif %}

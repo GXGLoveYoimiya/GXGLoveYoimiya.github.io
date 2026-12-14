@@ -30,6 +30,10 @@
                     el.classList.toggle("active", l == lang);
                 });
             });
+            // Blocks such as home-page excerpts
+            document.querySelectorAll("[data-lang-block]").forEach(function (el) {
+                el.style.display = el.getAttribute("data-lang-block") == lang ? "" : "none";
+            });
             // Short labels: data-zh / data-ja / data-en
             document.querySelectorAll("[data-i18n]").forEach(function (el) {
                 var t = el.getAttribute("data-" + lang);

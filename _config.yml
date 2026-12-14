@@ -82,5 +82,5 @@ netease_comment: false
 
 # Sidebar settings
 sidebar: true # whether or not using Sidebar.
-sidebar-about-description: "折腾安卓，写点 Root 和 LSPosed 模块"
+sidebar-about-description: "折腾安卓，写点 Root 和 LSPosed 模块 · Android をいじって、Root と LSPosed のモジュールを作っています · Tinkering with Android, writing Root and LSPosed modules"
 sidebar-avatar: https://github.com/GXGLoveYoimiya.png # use absolute URL, seeing it's used in both `/` and `/about/`

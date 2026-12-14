@@ -1,0 +1,1 @@
+{%- assign _p = include.post -%}{%- assign _a = _p.author | default: site.title -%}<span data-i18n data-zh="{{ _a }} 发布于 {{ _p.date | date: "%Y年%-m月%-d日" }}" data-ja="{{ _a }} · {{ _p.date | date: "%Y年%-m月%-d日" }}" data-en="Posted by {{ _a }} on {{ _p.date | date: "%B %-d, %Y" }}">Posted by {{ _a }} on {{ _p.date | date: "%B %-d, %Y" }}</span>

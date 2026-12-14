@@ -2,6 +2,8 @@
 layout:       post
 title:        "Hyper Picker Fix"
 subtitle:     "HyperOS 上选照片时用回小米相册的完整界面"
+subtitle-ja:  "HyperOS で写真を選ぶときに Xiaomi ギャラリーの選択画面を使う"
+subtitle-en:  "Use the full Xiaomi Gallery picker when picking photos on HyperOS"
 date:         2026-12-14 12:00:00
 author:       "GXGLoveYoimiya"
 header-style: text

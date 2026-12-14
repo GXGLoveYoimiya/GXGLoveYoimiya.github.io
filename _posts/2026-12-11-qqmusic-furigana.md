@@ -2,6 +2,8 @@
 layout:       post
 title:        "QQ Music Furigana"
 subtitle:     "给 QQ音乐的日文歌词标注振假名"
+subtitle-ja:  "QQ音楽の日本語歌詞にふりがなを付ける"
+subtitle-en:  "Add furigana to Japanese lyrics in QQ Music"
 date:         2026-12-11 12:02:00
 author:       "GXGLoveYoimiya"
 header-style: text

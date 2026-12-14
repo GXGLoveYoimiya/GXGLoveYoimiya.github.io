@@ -11,19 +11,13 @@ description: "折腾安卓的记录 · Android いじりの記録 · Notes on ti
         </h2>
         {% if post.subtitle %}
         <h3 class="post-subtitle">
-            {{ post.subtitle }}
+            {% include i18n-subtitle.html post=post %}
         </h3>
         {% endif %}
-        <div class="post-content-preview">
-            {% if post.lang == 'en' %}
-                {{ post.content | strip_html | truncate:300 }}
-            {% else %}
-                {{ post.content | strip_html | truncate:200 }}
-            {% endif %}
-        </div>
+        {% include i18n-excerpt.html post=post %}
     </a>
     <p class="post-meta">
-        Posted by {% if post.author %}{{ post.author }}{% else %}{{ site.title }}{% endif %} on {{ post.date | date: "%B %-d, %Y" }}
+        {% include i18n-meta.html post=post %}
     </p>
 </div>
 <hr>
@@ -34,12 +28,12 @@ description: "折腾安卓的记录 · Android いじりの記録 · Notes on ti
 <ul class="pager">
     {% if paginator.previous_page %}
     <li class="previous">
-        <a href="{{ paginator.previous_page_path | prepend: site.baseurl | replace: '//', '/' }}">&larr; Newer Posts</a>
+        <a href="{{ paginator.previous_page_path | prepend: site.baseurl | replace: '//', '/' }}">&larr; <span data-i18n data-zh="较新的文章" data-ja="新しい記事" data-en="Newer Posts">Newer Posts</span></a>
     </li>
     {% endif %}
     {% if paginator.next_page %}
     <li class="next">
-        <a href="{{ paginator.next_page_path | prepend: site.baseurl | replace: '//', '/' }}">Older Posts &rarr;</a>
+        <a href="{{ paginator.next_page_path | prepend: site.baseurl | replace: '//', '/' }}"><span data-i18n data-zh="较早的文章" data-ja="以前の記事" data-en="Older Posts">Older Posts</span> &rarr;</a>
     </li>
     {% endif %}
 </ul>

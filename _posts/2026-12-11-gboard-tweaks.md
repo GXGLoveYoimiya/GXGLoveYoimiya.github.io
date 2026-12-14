@@ -2,6 +2,8 @@
 layout:       post
 title:        "Gboard Tweaks"
 subtitle:     "给 Gboard 的拼音、日文、剪贴板和主题加点小改进"
+subtitle-ja:  "Gboard のピンイン、日本語、クリップボード、テーマに小さな改善を"
+subtitle-en:  "Small improvements to Gboard's Pinyin, Japanese, clipboard, and themes"
 date:         2026-12-11 12:01:00
 author:       "GXGLoveYoimiya"
 header-style: text

@@ -74,7 +74,7 @@ https://github.com/kitian616/jekyll-TeXt-theme
 							</h2>
 							{% if _article.subtitle %}
 							<h3 class="post-subtitle">
-								{{ _article.subtitle }}
+								{% include i18n-subtitle.html post=_article %}
 							</h3>
 							{% endif %}
 						</a>

@@ -2,6 +2,8 @@
 layout:       post
 title:        "Auto SIM PIN"
 subtitle:     "开机跳过 SIM PIN，解锁后自动输入"
+subtitle-ja:  "起動時の SIM PIN 画面をスキップし、ロック解除後に自動入力"
+subtitle-en:  "Skip the SIM PIN screen at boot and enter it automatically after unlocking"
 date:         2026-12-11 12:00:00
 author:       "GXGLoveYoimiya"
 header-style: text
