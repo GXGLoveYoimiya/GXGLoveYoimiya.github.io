@@ -88,3 +88,15 @@
 .sns-icons a:hover img {
   opacity: 0.8;
 }
+
+/* Sidebar is narrow: keep the five icons on one line */
+.sidebar-container .sns-icons {
+  white-space: nowrap;
+}
+.sidebar-container .sns-icons > li {
+  padding: 0 4px 0 0;
+}
+.sidebar-container .sns-icons img {
+  width: 28px;
+  height: 28px;
+}

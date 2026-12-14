@@ -104,7 +104,7 @@
         {% else %}
         <div class="site-heading">
         {% endif %}
-          <h1>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</h1>
+          <h1>{% if page.title %}<span data-i18n data-zh="{{ page.nav-zh | default: page.title }}" data-ja="{{ page.nav-ja | default: page.title }}" data-en="{{ page.title }}">{{ page.title }}</span>{% else %}{{ site.title }}{% endif %}</h1>
           <span class="subheading i18n-split">{{ page.description }}</span>
         </div>
       </div>
