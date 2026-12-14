@@ -200,12 +200,13 @@
   .short-about-section {
     text-align: center;
   }
-  .sidebar-container .short-about img {
+  .sidebar-container .short-about > img {
     width: 120px !important;
     margin: 0 auto 16px;
     border-radius: 50%;
   }
+  /* The footer right below already has these icons */
   .short-about-section .sns-icons {
-    display: inline-block;
+    display: none;
   }
 }
