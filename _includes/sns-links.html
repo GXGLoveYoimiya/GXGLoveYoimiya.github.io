@@ -8,6 +8,16 @@
 <ul class="list-inline">
 {% endif %}
 
+  {% if site.afdian_url %}
+  <li>
+    <a target="_blank" rel="noopener" href="{{ site.afdian_url }}" aria-label="爱发电 Afdian">
+      <span class="fa-stack fa-lg">
+        <i class="fa fa-circle fa-stack-2x"></i>
+        <i class="fa fa-heart fa-stack-1x fa-inverse"></i>
+      </span>
+    </a>
+  </li>
+  {% endif %}
   {% if site.douyin_url %}
   <li>
     <a target="_blank" rel="noopener" href="{{ site.douyin_url }}" aria-label="抖音 Douyin">
@@ -28,22 +38,22 @@
     </a>
   </li>
   {% endif %}
+  {% if site.x_username %}
+  <li>
+    <a target="_blank" rel="noopener" href="https://x.com/{{ site.x_username }}" aria-label="X">
+      <span class="fa-stack fa-lg">
+        <i class="fa fa-circle fa-stack-2x"></i>
+        <svg class="sns-svg" viewBox="0 0 24 24" style="width:0.9em;height:0.9em" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="currentColor"/></svg>
+      </span>
+    </a>
+  </li>
+  {% endif %}
   {% if site.RSS %}
   <li>
     <a href="{{ "/feed.xml" | prepend: site.baseurl }}">
       <span class="fa-stack fa-lg">
         <i class="fa fa-circle fa-stack-2x"></i>
         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
-      </span>
-    </a>
-  </li>
-  {% endif %}
-  {% if site.twitter_username %}
-  <li>
-    <a href="https://twitter.com/{{ site.twitter_username }}">
-      <span class="fa-stack fa-lg">
-        <i class="fa fa-circle fa-stack-2x"></i>
-        <i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
       </span>
     </a>
   </li>

@@ -10,7 +10,10 @@ All of my projects are on [GitHub](https://github.com/GXGLoveYoimiya) under GPL-
 - [Gboard Tweaks](https://github.com/GXGLoveYoimiya/GboardTweaks): Small improvements to Gboard's Pinyin, Japanese, clipboard, and themes (LSPosed module)
 - [AG Remote](https://github.com/GXGLoveYoimiya/AG-Remote): Use Antigravity on your PC remotely from a native mobile app over Tailscale
 - [QQ Music Furigana](https://github.com/GXGLoveYoimiya/QQMusicFurigana): Add furigana to Japanese lyrics in QQ Music (LSPosed module)
+- [Hyper Picker Fix](https://github.com/GXGLoveYoimiya/HyperPickerFix): Use the full Xiaomi Gallery picker, with all your albums, when picking photos on HyperOS (LSPosed module)
 
 ##### Contact
 
-If you have questions or suggestions, feel free to leave a comment in the corresponding project's GitHub Issues.
+If you have questions or suggestions, feel free to leave a comment in the corresponding project's GitHub Issues. You can also find me here:
+
+[Afdian](https://afdian.com/a/GXGLoveYoimiya) · [Douyin](https://www.douyin.com/user/MS4wLjABAAAAh7Cv8-jygFTXTckuZMequVZVlHD4RVW8-QG2-85f-SSdA32mVIqGWLwD8vu6LkOy) · [Bilibili](https://space.bilibili.com/687369550) · [X](https://x.com/GXGLoveYoimiya) · [GitHub](https://github.com/GXGLoveYoimiya)

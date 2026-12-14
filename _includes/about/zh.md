@@ -10,7 +10,10 @@
 - [Gboard Tweaks](https://github.com/GXGLoveYoimiya/GboardTweaks)：给 Gboard 的拼音、日文、剪贴板和主题加一些小改进（LSPosed 模块）
 - [AG Remote](https://github.com/GXGLoveYoimiya/AG-Remote)：通过 Tailscale，用手机原生 App 远程使用电脑上的 Antigravity
 - [QQ Music Furigana](https://github.com/GXGLoveYoimiya/QQMusicFurigana)：给 QQ音乐的日文歌词标注振假名（LSPosed 模块）
+- [Hyper Picker Fix](https://github.com/GXGLoveYoimiya/HyperPickerFix)：HyperOS 上选照片时改用小米相册的完整选图界面，能看到全部相册（LSPosed 模块）
 
 ##### 联系
 
-有问题或建议，欢迎到对应项目的 GitHub Issues 里留言。
+有问题或建议，欢迎到对应项目的 GitHub Issues 里留言。也可以在这些地方找到我：
+
+[爱发电](https://afdian.com/a/GXGLoveYoimiya) · [抖音](https://www.douyin.com/user/MS4wLjABAAAAh7Cv8-jygFTXTckuZMequVZVlHD4RVW8-QG2-85f-SSdA32mVIqGWLwD8vu6LkOy) · [哔哩哔哩](https://space.bilibili.com/687369550) · [X](https://x.com/GXGLoveYoimiya) · [GitHub](https://github.com/GXGLoveYoimiya)
