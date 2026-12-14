@@ -184,14 +184,14 @@
     max-height: none !important;
     overflow: visible !important;
   }
-  /* Three languages on one row */
+  /* Languages: one per row, indented under the language entry */
   .navbar-custom .lang-switch.open .lang-menu {
-    display: flex;
-    flex-wrap: wrap;
-    padding: 0 0 6px 10px;
+    display: block;
+    padding: 0 0 6px 28px;
   }
   .navbar-custom .nav .lang-menu li a {
-    padding: 2px 8px;
+    padding: 3px 15px;
+    line-height: 26px;
   }
 }
 
