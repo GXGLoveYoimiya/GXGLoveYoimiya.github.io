@@ -11,35 +11,35 @@
   {% if site.afdian_url %}
   <li>
     <a target="_blank" rel="noopener" href="{{ site.afdian_url }}" aria-label="爱发电 Afdian" title="Afdian">
-      <img src="{{ '/img/sns/afdian.png' | prepend: site.baseurl }}" alt="爱发电 Afdian" width="36" height="36">
+      <img src="{{ '/img/sns/afdian.png' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}" alt="爱发电 Afdian" width="36" height="36">
     </a>
   </li>
   {% endif %}
   {% if site.douyin_url %}
   <li>
     <a target="_blank" rel="noopener" href="{{ site.douyin_url }}" aria-label="抖音 Douyin" title="Douyin">
-      <img src="{{ '/img/sns/douyin.png' | prepend: site.baseurl }}" alt="抖音 Douyin" width="36" height="36">
+      <img src="{{ '/img/sns/douyin.png' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}" alt="抖音 Douyin" width="36" height="36">
     </a>
   </li>
   {% endif %}
   {% if site.bilibili_uid %}
   <li>
     <a target="_blank" rel="noopener" href="https://space.bilibili.com/{{ site.bilibili_uid }}" aria-label="哔哩哔哩 Bilibili" title="Bilibili">
-      <img src="{{ '/img/sns/bilibili.svg' | prepend: site.baseurl }}" alt="哔哩哔哩 Bilibili" width="36" height="36">
+      <img src="{{ '/img/sns/bilibili.svg' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}" alt="哔哩哔哩 Bilibili" width="36" height="36">
     </a>
   </li>
   {% endif %}
   {% if site.x_username %}
   <li>
     <a target="_blank" rel="noopener" href="https://x.com/{{ site.x_username }}" aria-label="X" title="X">
-      <img src="{{ '/img/sns/x.png' | prepend: site.baseurl }}" alt="X" width="36" height="36">
+      <img src="{{ '/img/sns/x.png' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}" alt="X" width="36" height="36">
     </a>
   </li>
   {% endif %}
   {% if site.github_username %}
   <li>
     <a target="_blank" rel="noopener" href="https://github.com/{{ site.github_username }}" aria-label="GitHub" title="GitHub">
-      <img src="{{ '/img/sns/github.png' | prepend: site.baseurl }}" alt="GitHub" width="36" height="36">
+      <img src="{{ '/img/sns/github.png' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}" alt="GitHub" width="36" height="36">
     </a>
   </li>
   {% endif %}
