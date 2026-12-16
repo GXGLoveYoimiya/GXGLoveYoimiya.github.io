@@ -11,6 +11,8 @@
 - [AG Remote](https://github.com/GXGLoveYoimiya/AG-Remote)：Tailscale 経由で、スマホのネイティブアプリから PC 上の Antigravity をリモート操作
 - [Re:QQ Music](https://github.com/GXGLoveYoimiya/ReQQMusic)：QQ音楽の日本語歌詞にふりがなを付け、ローカル曲のマッチングを改善（LSPosed モジュール、旧名 QQ Music Furigana）
 - [Hyper Picker Fix](https://github.com/GXGLoveYoimiya/HyperPickerFix)：HyperOS で写真を選ぶときに、すべてのアルバムを表示できる Xiaomi ギャラリーの選択画面を使う（LSPosed モジュール）
+- [Hyper Market Fix](https://github.com/GXGLoveYoimiya/HyperMarketFix)：手動で入れた Xiaomi アプリストアで HyperOS でもアプリをインストールできるようにし、ストアの統計送信もオフにできる（LSPosed モジュール）
+- [Multi Assistant](https://github.com/GXGLoveYoimiya/MultiAssistant)：デフォルトの音声アシスタントを変えても Hey Google を使え、画面オフでも起動できる。グローバル版 HyperOS で Super XiaoAi を修復（LSPosed モジュール）
 
 ##### 連絡先
 

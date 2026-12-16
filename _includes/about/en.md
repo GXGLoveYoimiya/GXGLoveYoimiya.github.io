@@ -11,6 +11,8 @@ All of my projects are on [GitHub](https://github.com/GXGLoveYoimiya) under GPL-
 - [AG Remote](https://github.com/GXGLoveYoimiya/AG-Remote): Use Antigravity on your PC remotely from a native mobile app over Tailscale
 - [Re:QQ Music](https://github.com/GXGLoveYoimiya/ReQQMusic): Furigana for Japanese lyrics and better local song matching in QQ Music (LSPosed module, formerly QQ Music Furigana)
 - [Hyper Picker Fix](https://github.com/GXGLoveYoimiya/HyperPickerFix): Use the full Xiaomi Gallery picker, with all your albums, when picking photos on HyperOS (LSPosed module)
+- [Hyper Market Fix](https://github.com/GXGLoveYoimiya/HyperMarketFix): Let a manually installed Xiaomi App Store install apps on HyperOS, and turn off the store's statistics reporting (LSPosed module)
+- [Multi Assistant](https://github.com/GXGLoveYoimiya/MultiAssistant): Keep Hey Google working with another default assistant and with the screen off; fix Super XiaoAi on global HyperOS (LSPosed module)
 
 ##### Contact
 
